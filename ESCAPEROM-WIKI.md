@@ -8,5 +8,7 @@ El juego se basa en un escape-room, en el que el jugador tiene que superar disti
 
 Los objetivos iniciales que teniamos, eran crear un juego del tipo escape room, en el que el usuario tuviese que  ir realizando distintas pruebas de manera sucesiva para poder llegar a una meta, que en este caso es ganar el juego. Para ello en un primer momento ideamos un esquema para saber que acciones ibamos a realizar y en que orden para que tuviese un sentido en la historia y además para facilitar la escritura del código.
 
+![]
+
 
 
