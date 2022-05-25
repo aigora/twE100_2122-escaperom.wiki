@@ -21,4 +21,6 @@ printf("WARNING: Para que el juego funcione correctamente se debe crear en tu eq
         switch(opciones)
 ´´´
   
- Tras el printf, lo que se va a hacer es pausar el programa y así tras el system ("PAUSE"), el programa continua con normalidad una vez que se de a una tecla para que siga.
+ 
+
+Tras el printf, lo que se va a hacer es pausar el programa y así tras el system ("PAUSE"), el programa continua con normalidad una vez que se de a una tecla para que siga.
