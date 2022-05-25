@@ -1,0 +1,1 @@
+Respecto a las funcionalidades implemetadas en este trabajo,
