@@ -1,1 +1,4 @@
-Respecto a las funcionalidades implemetadas en este trabajo,
+Respecto a las funcionalidades implementadas en este trabajo, son:
+*  Sistem cls
+*  Fflush
+*  Sistem pause
