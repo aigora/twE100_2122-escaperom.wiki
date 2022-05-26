@@ -19,3 +19,11 @@ construidas también a partir de funciones que se explicarán más adelante.
     Es una de las funciones que se originan tras acceder al menú. En ella, le pedirán que escriba el nombre con el que desea guardar la partida, pueden ocurrir dos casos: que se guarde correctamente y posteriormente se inicie el juego, o que de error porque ya hay una partida creada con dicho nombre y en este caso, debería haber escogido en el menú la opción '_Cargar Partida_'.
 
     La forma escrita de la función en la LibreriaFuncionesCodigo.h es: **void nueva_partida (partida datos[], char nombre_jugador[], int *numero_partidas)***
+
+- **Función de _Cargar Partida_:**
+
+   Es una de las funciones que se originan tras acceder al menú. En ella, le pedirán en nombre con el que guardo su partida, pueden ocurrir dos casos: que encuentre la partida con el nombre con el que la guardo y continuar el juego, o que de error porque no hay ninguna partida guardada con dicho nombre y por tanto, debería haber escogido en la menú la opción '_Nueva Partida_'.
+
+     La forma escrita de la función en la LibreriaFuncionesCodigo.h es: **void cargar_partida (partida datos[], char nombre_jugador[], int *numero_partidas)***
+
+- **Función de _Comprobar Ficheros_:**
