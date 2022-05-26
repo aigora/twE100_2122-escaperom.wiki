@@ -16,4 +16,6 @@ construidas también a partir de funciones que se explicarán más adelante.
 
 - **Función de _Nueva Partida_:**
 
-    Es una de las funciones que se originan tras acceder al menú. En ella, 
+    Es una de las funciones que se originan tras acceder al menú. En ella, le pedirán que escriba el nombre con el que desea guardar la partida, pueden ocurrir dos casos: que se guarde correctamente y posteriormente se inicie el juego, o que de error porque ya hay una partida creada con dicho nombre y en este caso, debería haber escogido en el menú la opción '_Cargar Partida_'.
+
+    La forma escrita de la función en la LibreriaFuncionesCodigo.h es: **void nueva_partida (partida datos[], char nombre_jugador[], int *numero_partidas)***
