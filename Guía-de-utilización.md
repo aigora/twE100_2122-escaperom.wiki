@@ -10,3 +10,4 @@ Una vez que se ha seleccionado la opción de partida que se desea jugar, el jueg
 Junto con la toma de decisiones, también tienes pruebas que superar para poder continuar jugando.
 
 Esta mecánica es la que se repite a lo largo del juego. Si se consigue llegar al final de la partida superando todas estas pruebas, el juego estará superado, en caso contrario, habrá que iniciar otra partida.
+
