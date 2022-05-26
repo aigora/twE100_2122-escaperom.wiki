@@ -37,3 +37,7 @@ construidas también a partir de funciones que se explicarán más adelante.
      La forma escrita de la función en la LibreriaFuncionesCodigo.h es: **void cargar_partida (partida datos[], char nombre_jugador[], int *numero_partidas)***
 
 - **Función de _Comprobar Ficheros_:**
+
+    Esta función no se encuentra disponible desde el menú, ya que únicamente sirve para comprobar que el fichero donde están guardadas las partidas existe. Además, también cuenta cuantas partidas hay guardadas en un vector contador. El único problema que se pueda encontrar en esta función, es que el fichero no este creado o se haya creado con un nombre diferente.
+
+    La forma escrita de la función en la LibreriaFuncionesCodigo.h es: **int  comprobar_fichero_partidas (partida datos[], int *numero_partidas)***
