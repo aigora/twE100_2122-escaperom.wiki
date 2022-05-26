@@ -18,7 +18,7 @@ construidas también a partir de funciones que se explicarán más adelante.
 
 - **Función de _Nueva Partida_:**
 
-    Es una de las funciones que se originan tras acceder al menú. En ella, le pedirán que escriba el nombre con el que desea guardar la partida, pueden ocurrir tres casos: 
+    Es una de las funciones que se originan tras acceder al menú. En ella, le pedirán que escriba el nombre con el que desea guardar la partida y accederá al fichero con los nombres de las partidas y comprobar que no existe dicho nombre, pueden ocurrir tres casos: 
 
     1. Que se guarde correctamente y posteriormente se inicie el juego.
     2. Que de error porque ya hay una partida creada con dicho nombre y en este caso, debería haber escogido en el menú la opción '_Cargar Partida_'.
@@ -28,7 +28,7 @@ construidas también a partir de funciones que se explicarán más adelante.
 
 - **Función de _Cargar Partida_:**
 
-   Es una de las funciones que se originan tras acceder al menú. En ella, le pedirán en nombre con el que guardo su partida, pueden ocurrir tres casos: 
+   Es una de las funciones que se originan tras acceder al menú. En ella, le pedirán el nombre con el que guardo su partida, accederá al fichero con los nombres de las partidas y comprobar si existe dicho nombre, pueden ocurrir tres casos: 
 
     1. Que encuentre la partida con el nombre con el que la guardo y continuar el juego.
     2. Que de error porque no hay ninguna partida guardada con dicho nombre y por tanto, debería haber escogido en la menú la opción '_Nueva Partida_'.
