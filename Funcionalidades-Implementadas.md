@@ -20,7 +20,7 @@ void menu(int *opcion)
 
 	scanf("%i", &*opcion);
 }
-´´´
+```
 
 *  **Fflush**
 
