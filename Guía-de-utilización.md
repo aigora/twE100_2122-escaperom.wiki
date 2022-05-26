@@ -1,0 +1,1 @@
+El juego como ya se ha comentado, se basa en una especie de escae roo
