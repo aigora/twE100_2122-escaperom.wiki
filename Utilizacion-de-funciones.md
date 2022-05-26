@@ -41,3 +41,11 @@ construidas también a partir de funciones que se explicarán más adelante.
     Esta función no se encuentra disponible desde el menú, ya que únicamente sirve para comprobar que el fichero donde están guardadas las partidas existe. Además, también cuenta cuantas partidas hay guardadas en un vector contador. El único problema que se pueda encontrar en esta función, es que el fichero no este creado o se haya creado con un nombre diferente.
 
     La forma escrita de la función en la LibreriaFuncionesCodigo.h es: **int  comprobar_fichero_partidas (partida datos[], int *numero_partidas)***
+
+- **Función del _Juego_:**
+
+    Esta función no se encuentra disponible desde el menú, ya que únicamente sirve para acceder y jugar al juego. Este, se inicia tras haber terminado la comprobación de la función _Nueva Partida_ o _Cargar Partida_ (según lo deseado) y la función _Comprobar Ficheros_.
+
+    Esta función es la más importante de todas ya que es donde reside todo el juego. Es donde se encuentran todas las variables, todas las tomas de decision y la historia del juego además de las pruebas que se realizarán a lo largo del mismo. Predominan los bucles do-while y las condicionales if-else e if-else if-else; ya que por tratarse de un juego de toma de decisiones donde solo un final es correcto, pensamos que está es la mejor manera de que se pueda acceder a él.
+
+     La forma escrita de la función en la LibreriaFuncionesCodigo.h es: **int juego(char nombre_jugador[])***
