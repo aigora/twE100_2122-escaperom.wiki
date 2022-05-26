@@ -11,3 +11,7 @@ Junto con la toma de decisiones, también tienes pruebas que superar para poder 
 
 Esta mecánica es la que se repite a lo largo del juego. Si se consigue llegar al final de la partida superando todas estas pruebas, el juego estará superado, en caso contrario, habrá que iniciar otra partida.
 
+En el siguiente esquema podemos ver el desarrollo del juego explicado:
+
+![](https://github.com/aigora/twE100_2122-escaperom/blob/master/Images/Historia_info.drawio.png)
+
